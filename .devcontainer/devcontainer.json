@@ -1,0 +1,24 @@
+{
+  "name": "Java Project with JDK 17",
+  
+  // ใช้ base image ของ Dev Containers หรือ Alpine/Ubuntu ที่คุณคุ้นเคย
+  "image": "mcr.microsoft.com/devcontainers/java:17", 
+  // หรือใช้ Features เพื่อเพิ่ม Java เข้าไป
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "17", // ระบุเวอร์ชัน JDK ที่ต้องการ
+      "installMaven": "true", // ติดตั้ง Maven ด้วย
+      "installGradle": "false"
+    }
+  },
+
+  // การตั้งค่าเพิ่มเติมสำหรับ VS Code (ถ้าต้องการ)
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "Pivotal.vscode-boot-dev-pack"
+      ]
+    }
+  }
+}
